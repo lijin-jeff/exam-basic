@@ -103,7 +103,7 @@
 				userInfo: {
 					sex: 0,
 					nickname: '',
-					avatar: 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png',
+					avatar: '/static/userinfo_avatar.png',
 					remark: ''
 				},
 			}

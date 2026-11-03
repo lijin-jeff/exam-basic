@@ -461,11 +461,11 @@
 						this.userAvatar = userInfo.avatar;
 					} else {
 						// 使用默认头像
-						this.userAvatar = 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+						this.userAvatar = '/static/userinfo_avatar.png';
 					}
 				} catch (error) {
 					console.error('[CommentSection] 获取用户信息失败:', error);
-					this.userAvatar = 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+					this.userAvatar = '/static/userinfo_avatar.png';
 				}
 			},
 			

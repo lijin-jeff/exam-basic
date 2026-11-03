@@ -270,7 +270,7 @@
 				userInfo: {
 					sex: 0,
 					nickname: '',
-					avatar: 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png',
+					avatar: '/static/userinfo_avatar.png',
 					remark: ''
 				},
 				startDate: '1990-00-00',
@@ -278,7 +278,7 @@
 				userFormData: {
 					sex: 0,
 					nickname: '',
-					avatar: 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png',
+					avatar: '/static/userinfo_avatar.png',
 					remark: ''
 				},
 			}

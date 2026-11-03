@@ -30,7 +30,7 @@
             <view class="tn-flex items-center">
               <tn-avatar 
                 :size="40" 
-                :src="noteDetail.user.avatar || 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'" 
+                :src="noteDetail.user.avatar || '/static/userinfo_avatar.png'" 
                 class="tn-margin-right"
               />
               <view class="flex-1">
@@ -107,7 +107,7 @@
               <view class="tn-flex items-center">
                 <tn-avatar 
                   :size="32" 
-                  :src="child.user.avatar || 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'"
+                  :src="child.user.avatar || '/static/userinfo_avatar.png'"
                   class="tn-margin-right"
                 />
                 <view class="flex-1">
@@ -168,7 +168,7 @@
                   <view class="tn-flex items-start">
                     <tn-avatar 
                       :size="28" 
-                      :src="reply.user.avatar || 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'"
+                      :src="reply.user.avatar || '/static/userinfo_avatar.png'"
                       class="tn-margin-right-sm"
                     />
                     <view class="flex-1">
@@ -454,11 +454,11 @@ export default {
         if (userInfo && userInfo.avatar) {
           this.userAvatar = userInfo.avatar;
         } else {
-          this.userAvatar = 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+          this.userAvatar = '/static/userinfo_avatar.png';
         }
       } catch (error) {
         console.error('[NoteDetail] 获取用户信息失败:', error);
-        this.userAvatar = 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+        this.userAvatar = '/static/userinfo_avatar.png';
       }
     },
     
@@ -498,7 +498,7 @@ export default {
       
       // 将后端返回的 like_users 转换为 tn-avatar-group 所需的格式
       this.likeUsers = this.noteDetail.like_users.map(user => ({
-        src: user.avatar || 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'
+        src: user.avatar || '/static/userinfo_avatar.png'
       }));
     },
     
@@ -515,7 +515,7 @@ export default {
         
         if (res && res.code === 1 && res.data && res.data.length > 0) {
           this.likeUsers = res.data.map(user => ({
-            src: user.avatar || 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'
+            src: user.avatar || '/static/userinfo_avatar.png'
           }));
         } else {
           this.likeUsers = [];

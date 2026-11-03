@@ -14,7 +14,7 @@
     <view class="tn-flex tn-message-fixed" :style="{paddingTop: vuex_custom_bar_height + 'px'}">
       <view class="tn-flex-1 tn-padding-sm tn-margin-xs tn-radius" @click="switchType(1)">
         <view class="tn-flex tn-flex-direction-column tn-flex-row-center tn-flex-col-center">
-          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-orange tn-color-white">
+          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-orange tn-color-white" :style="iconBgStyle">
             <view class="tn-icon-topics-fill">
               <tn-badge v-if="unreadCounts.comment > 0" backgroundColor="#E72F8C" fontColor="#FFFFFF" :absolute="true" :fontSize="22">
                 <text>{{ unreadCounts.comment > 99 ? '99+' : unreadCounts.comment }}</text>
@@ -28,7 +28,7 @@
       </view>
       <view class="tn-flex-1 tn-padding-sm tn-margin-xs tn-radius" @click="switchType(2)">
         <view class="tn-flex tn-flex-direction-column tn-flex-row-center tn-flex-col-center">
-          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-red tn-color-white">
+          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-red tn-color-white" :style="iconBgStyle">
             <view class="tn-icon-like-fill">
               <tn-badge v-if="unreadCounts.like > 0" backgroundColor="#E72F8C" fontColor="#FFFFFF" :absolute="true" :fontSize="22">
                 <text>{{ unreadCounts.like > 99 ? '99+' : unreadCounts.like }}</text>
@@ -42,7 +42,7 @@
       </view>
       <view class="tn-flex-1 tn-padding-sm tn-margin-xs tn-radius" @click="switchType(3)">
         <view class="tn-flex tn-flex-direction-column tn-flex-row-center tn-flex-col-center">
-          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-cyan tn-color-white">
+          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-cyan tn-color-white" :style="iconBgStyle">
             <view class="tn-icon-praise-fill">
               <tn-badge v-if="unreadCounts.reward > 0" backgroundColor="#E72F8C" fontColor="#FFFFFF" :absolute="true" :fontSize="22">
                 <text>{{ unreadCounts.reward > 99 ? '99+' : unreadCounts.reward }}</text>
@@ -56,7 +56,7 @@
       </view>
       <view class="tn-flex-1 tn-padding-sm tn-margin-xs tn-radius" @click="switchType(4)">
         <view class="tn-flex tn-flex-direction-column tn-flex-row-center tn-flex-col-center">
-          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-blue tn-color-white">
+          <view class="icon1__item--icon tn-flex tn-flex-row-center tn-flex-col-center tn-shadow-blur tn-bg-blue tn-color-white" :style="iconBgStyle">
             <view class="tn-icon-notice-fill">
               <tn-badge v-if="unreadCounts.system > 0" backgroundColor="#E72F8C" fontColor="#FFFFFF" :absolute="true" :fontSize="22">
                 <text>{{ unreadCounts.system > 99 ? '99+' : unreadCounts.system }}</text>
@@ -167,6 +167,7 @@
 <script>
   import template_page_mixin from '@/libs/mixin/template_page_mixin.js'
   import messageApi from '@/util/api/message.js'
+  import { fullImage } from '@/util/decorate'
   
 	export default {
     name: 'TemplateMessage',
@@ -235,6 +236,12 @@
         this.fetchMessageList()
       }
     },
+		computed: {
+      // 图标光晕背景：域名取后台配置的文件域名（globalData.domain），不写死 CDN
+      iconBgStyle() {
+        return { '--icon-bg-url': 'url(' + fullImage('/uploads/images/common/icon_bg5.png') + ')' }
+      }
+		},
 		methods: {
       /**
        * 获取未读消息数量
@@ -444,10 +451,10 @@
           if (typeof extra === 'string') {
             extra = JSON.parse(extra)
           }
-          return extra?.sender_avatar || 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'
+          return extra?.sender_avatar || '/static/userinfo_avatar.png'
         } catch (error) {
           console.error('解析头像失败:', error)
-          return 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'
+          return '/static/userinfo_avatar.png'
         }
       },
       
@@ -567,7 +574,7 @@
           opacity: 1;
           transform: scale(1, 1);
           background-size: 100% 100%;
-          background-image: url(https://resource.tuniaokj.com/images/cool_bg_image/icon_bg5.png);
+          background-image: var(--icon-bg-url);
         }
       }
     }

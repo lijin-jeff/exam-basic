@@ -268,7 +268,7 @@
 				
 			const imageUrl = this.questionContent && this.questionContent.image 
 				? this.questionContent.image 
-				: 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+				: '/static/userinfo_avatar.png';
 				
 			return {
 				title,
@@ -285,7 +285,7 @@
 				
 			const imageUrl = this.questionContent && this.questionContent.image 
 				? this.questionContent.image 
-				: 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+				: '/static/userinfo_avatar.png';
 				
 			return {
 				title,

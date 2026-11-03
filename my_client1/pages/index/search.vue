@@ -344,7 +344,7 @@
 				}
 				// 如果图片URL为空，返回默认图片
 				if (!image) {
-					return 'https://datiqiniu.allpp.cn/static/jingjiexi.png'
+					return '/static/jingjiexi.png'
 				}
 				// 从全局配置获取域名
 				const domain = getApp().globalData.domain || ''

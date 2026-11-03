@@ -28,7 +28,7 @@
       <view class="login__bg login__bg--top">
         <image
           class="bg"
-          src="https://datiqiniu.allpp.cn/static/login-top2.png"
+          src="/static/login-top2.png"
           mode="widthFix"
         />
       </view>
@@ -362,7 +362,7 @@
       <!-- 底部背景图片-->
       <view class="login__bg login__bg--bottom">
         <image
-          src="https://datiqiniu.allpp.cn/static/login-bottom2.png"
+          src="/static/login-bottom2.png"
           mode="widthFix"
         />
       </view>

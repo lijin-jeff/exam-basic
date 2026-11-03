@@ -173,7 +173,7 @@
 			return {
 				mainColor: getApp().globalData.mainColor,
 				mobile: getApp().globalData.mobile,
-				serviceQrCode: getApp().globalData.serviceQrCode || 'https://datiqiniu.allpp.cn/static/qrCode.png',
+				serviceQrCode: getApp().globalData.serviceQrCode || '/static/qrCode.png',
 				customerWechat: getApp().globalData.customerWechat || 'customerWechat',
 				// 装修数据（type=3 客服页面，免登录）
 				decoPageMeta: null,

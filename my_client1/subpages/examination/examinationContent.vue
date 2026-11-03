@@ -644,7 +644,6 @@
 			align-items: center;
 			justify-content: center;
 			font-weight: bold;
-			background-image: url(https://tnuiimage.tnkjapp.com/title_bg/title44.png);
 			background-size: cover;
 		}
 	}

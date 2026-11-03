@@ -14,7 +14,7 @@ import { getPlatformDeviceInfo } from '@/util/platformInfo.js'
 export default {
   globalData: {
     showAd: false,
-    defaultAvatar: 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png',
+    defaultAvatar: '/static/userinfo_avatar.png',
     mainColor: "#42B476",
     mainErrorColor: "#E83A30",
     // 辅助色与按钮文字色（由后台“前端风格”装修配置覆盖，下为默认值）
@@ -24,7 +24,7 @@ export default {
     // 顶部导航渐变色（后台下发主题色附近的几色，空则由图鸟色环按主色推导）
     navColors: [],
     mobile: '1234567890',//客服手机号，可以后台设置。会被接口数据覆盖
-    serviceQrCode: 'https://datiqiniu.allpp.cn/static/qrCode.png', // 默认值，，可以后台设置。会被接口数据覆盖
+    serviceQrCode: '/static/qrCode.png', // 默认值，，可以后台设置。会被接口数据覆盖
     otherSettings: {},// 其他配置项，用于存储其他自定义配置
     integralRes: '',// 积分配置，用于显示用户积分规则
     sysConfig: { website: {} },// 系统配置项，用于存储系统配置

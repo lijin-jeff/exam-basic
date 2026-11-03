@@ -34,7 +34,7 @@
               <image class="image" :src="userInfo.avatar" mode="aspectFill"></image>
             </view>
             <view v-else class="avatar__empty">
-              <image class="image" src="https://datiqiniu.allpp.cn/static/userinfo_avatar.png" mode="aspectFill"></image>
+              <image class="image" src="/static/userinfo_avatar.png" mode="aspectFill"></image>
             </view>
             <view class="avatar--icon">
               <view class="tn-icon-camera-fill"></view>

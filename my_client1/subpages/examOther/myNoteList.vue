@@ -96,7 +96,7 @@
                 <view class="tn-flex items-center">
                   <tn-avatar 
                     :size="40" 
-                    :src="note.user.avatar || 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png'" 
+                    :src="note.user.avatar || '/static/userinfo_avatar.png'" 
                     class="tn-margin-right"
                   />
                   <view class="flex-1">
@@ -371,11 +371,11 @@ export default {
         if (userInfo && userInfo.avatar) {
           this.userAvatar = userInfo.avatar;
         } else {
-          this.userAvatar = 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+          this.userAvatar = '/static/userinfo_avatar.png';
         }
       } catch (error) {
         console.error('[MyNoteList] 获取用户信息失败:', error);
-        this.userAvatar = 'https://datiqiniu.allpp.cn/static/userinfo_avatar.png';
+        this.userAvatar = '/static/userinfo_avatar.png';
       }
     },
     // 内部选项卡切换事件
