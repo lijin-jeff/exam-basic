@@ -1,0 +1,54 @@
+/* 客服卡片共用样式：白卡容器 + 信息行（二维码卡与联系卡共用），供各组件 scoped 引入 */
+.service-card {
+	background-color: #fff;
+	border-radius: 24rpx;
+	padding: 20rpx;
+	margin-bottom: 30rpx;
+	box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.04);
+}
+
+.info-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 16rpx 0;
+}
+
+.row-left {
+	display: flex;
+	align-items: center;
+}
+
+.row-icon-wrap {
+	width: 68rpx;
+	height: 68rpx;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-right: 20rpx;
+}
+
+.row-icon {
+	font-size: 36rpx;
+}
+
+.row-label {
+	font-size: 30rpx;
+	color: #333;
+	font-weight: 500;
+}
+
+.row-right {
+	display: flex;
+	align-items: center;
+}
+
+.row-value {
+	font-size: 28rpx;
+	color: #666;
+}
+
+.row-value--gray {
+	color: #999;
+}

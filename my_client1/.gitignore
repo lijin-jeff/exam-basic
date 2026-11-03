@@ -1,0 +1,35 @@
+# Build outputs
+/unpackage/dist/*
+/node_modules/*
+/dist/*
+/build/*
+
+# Editor / IDE
+/.idea/*
+/.vscode/*
+*.swp
+*.swo
+
+# HBuilderX
+.hbuilderx
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+# miniprogram-ci 本地配置（含私钥路径，勿提交；用 ci.config.example.json 作模板）
+ci.config.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Package manager
+.npm
+.cache

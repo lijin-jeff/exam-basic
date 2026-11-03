@@ -1,0 +1,64 @@
+	.template-details {
+		margin: 0;
+		width: 100%;
+		height: 100vh;
+		color: #fff;
+		overflow: hidden;
+	}
+
+	/* 胶囊*/
+	.tn-custom-nav-bar__back {
+		width: 100%;
+		height: 100%;
+		position: relative;
+		display: flex;
+		justify-content: space-evenly;
+		align-items: center;
+		box-sizing: border-box;
+		background-color: rgba(0, 0, 0, 0.15);
+		border-radius: 1000rpx;
+		border: 1rpx solid rgba(255, 255, 255, 0.5);
+		color: #FFFFFF;
+		font-size: 18px;
+
+		.icon {
+			display: block;
+			flex: 1;
+			margin: auto;
+			text-align: center;
+		}
+
+		&:before {
+			content: " ";
+			width: 1rpx;
+			height: 110%;
+			position: absolute;
+			top: 22.5%;
+			left: 0;
+			right: 0;
+			margin: auto;
+			transform: scale(0.5);
+			transform-origin: 0 0;
+			pointer-events: none;
+			box-sizing: border-box;
+			opacity: 0.7;
+			background-color: #FFFFFF;
+		}
+	}
+
+.tn-navbg {
+  /* 导航栏底色取后台「前端风格」下发的主题色邻近 6 色（图鸟内置色板），色带在首屏内全部可辨 */
+  background: linear-gradient(-120deg, var(--theme-nav-1, #31E749) 0%, var(--theme-nav-2, #24F083) 17%, var(--theme-nav-3, #2DE8BD) 33%, var(--theme-nav-4, #31C9E8) 50%, var(--theme-nav-5, #3D7EFF) 67%, var(--theme-nav-6, #3646FF) 83%, var(--theme-nav-1, #31E749) 100%);
+  background-size: 140% 140%;
+  animation: gradientBG 10s ease infinite;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+@keyframes gradientBG { 
+  0% { background-position: 0% 50%; } 
+  50% { background-position: 100% 50%; } 
+  100% { background-position: 0% 50%; } 
+}

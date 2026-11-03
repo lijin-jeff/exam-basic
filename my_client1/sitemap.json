@@ -1,0 +1,34 @@
+{
+  "desc": "小程序页面收录规则，详见 https://developers.weixin.qq.com/miniprogram/dev/reference/configuration/sitemap.html",
+  "rules": [
+    { "action": "disallow", "page": "subpages/user/*" },
+    { "action": "disallow", "page": "subpages/integral/*" },
+    { "action": "disallow", "page": "pages/page/user" },
+
+    { "action": "disallow", "page": "subpages/exam/components/commonQuestion" },
+    { "action": "disallow", "page": "subpages/exam/questionSetting" },
+    { "action": "disallow", "page": "subpages/examMn/*" },
+    { "action": "disallow", "page": "subpages/examError/*" },
+    { "action": "disallow", "page": "subpages/examCollection/*" },
+    { "action": "disallow", "page": "subpages/examHistory/*" },
+    { "action": "disallow", "page": "subpages/examOther/myNoteList" },
+    { "action": "disallow", "page": "subpages/examOther/noteDetail" },
+    { "action": "disallow", "page": "subpages/examOther/myCorrectionList" },
+    { "action": "disallow", "page": "subpages/examOther/correctionForm" },
+    { "action": "disallow", "page": "subpages/examEdit/*" },
+
+    { "action": "disallow", "page": "subpages/countdown/followList" },
+
+    { "action": "allow", "page": "pages/index/index", "priority": 1.0 },
+    { "action": "allow", "page": "subpages/news/content", "priority": 0.9 },
+    { "action": "allow", "page": "subpages/news/articleList", "priority": 0.7 },
+    { "action": "allow", "page": "subpages/resource/content", "priority": 0.9 },
+    { "action": "allow", "page": "subpages/resource/resourceList", "priority": 0.7 },
+    { "action": "allow", "page": "subpages/countdown/detail", "priority": 0.7 },
+    { "action": "allow", "page": "subpages/common/helpContent", "priority": 0.5 },
+    { "action": "allow", "page": "subpages/common/helpList", "priority": 0.5 },
+    { "action": "allow", "page": "subpages/common/policyContent", "priority": 0.5 },
+
+    { "action": "disallow", "page": "*" }
+  ]
+}
